@@ -1,0 +1,18 @@
+.toast {
+  position: fixed;
+  top: 18px;
+  right: 18px;
+  z-index: 9999;
+  padding: 11px 20px;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  font-weight: 700;
+  font-size: 13.5px;
+  max-width: 360px;
+  color: #fff;
+  animation: fadeInDown 0.2s ease;
+}
+
+.toast.ok    { background: var(--green-dk); }
+.toast.warn  { background: var(--amber); }
+.toast.error { background: var(--red-dk); }

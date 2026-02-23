@@ -1,0 +1,197 @@
+.panel {
+  width: 268px;
+  flex-shrink: 0;
+}
+
+.card {
+  background: #fff;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+}
+
+.cardHeader {
+  color: #fff;
+  padding: 11px 15px;
+  font-weight: 800;
+  font-size: 12.5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cardHeader .count {
+  opacity: 0.6;
+  font-weight: 400;
+  font-size: 11.5px;
+}
+
+/* Upload */
+.uploadSection {
+  padding: 12px 13px;
+  border-bottom: 1px solid var(--gray-100);
+}
+
+.uploadBtn {
+  width: 100%;
+  padding: 9px 0;
+  border-radius: var(--radius-md);
+  font-weight: 700;
+  font-size: 12.5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border-width: 2px;
+  border-style: dashed;
+  background: transparent;
+  transition: opacity 0.15s;
+}
+
+.uploadBtn:hover {
+  opacity: 0.8;
+}
+
+.uploadHint {
+  margin-top: 9px;
+  font-size: 11px;
+  color: var(--gray-400);
+  text-align: center;
+  line-height: 1.5;
+}
+
+/* Search */
+.searchSection {
+  padding: 9px 11px;
+  border-bottom: 1px solid var(--gray-100);
+}
+
+.searchInput {
+  width: 100%;
+  padding: 7px 11px;
+  border: 1.5px solid var(--gray-200);
+  border-radius: var(--radius-sm);
+  font-size: 12.5px;
+  outline: none;
+  background: var(--gray-50);
+  transition: border-color 0.15s;
+}
+
+.searchInput:focus {
+  border-color: var(--gray-400);
+}
+
+/* List */
+.list {
+  max-height: calc(100vh - 370px);
+  overflow-y: auto;
+  padding: 5px 7px 10px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--gray-200) transparent;
+}
+
+.list::-webkit-scrollbar {
+  width: 4px;
+}
+
+.list::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.list::-webkit-scrollbar-thumb {
+  background: var(--gray-200);
+  border-radius: 4px;
+}
+
+.emptyMessage {
+  text-align: center;
+  color: var(--gray-400);
+  font-size: 12.5px;
+  padding: 18px 0;
+}
+
+/* Volunteer item */
+.item {
+  padding: 6px 9px;
+  margin: 2px 0;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--gray-200);
+  background: var(--gray-50);
+  cursor: grab;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--gray-700);
+  user-select: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: background 0.1s, border-color 0.1s;
+}
+
+.item:active {
+  cursor: grabbing;
+}
+
+.item.dragging {
+  background: var(--dragging-bg, #f0f0f0);
+  border-color: var(--dragging-color, #ccc);
+}
+
+.item .handle {
+  opacity: 0.3;
+  font-size: 10px;
+}
+
+.item .name {
+  flex: 1;
+}
+
+.countBadge {
+  font-size: 9.5px;
+  font-weight: 800;
+  border-radius: 20px;
+  padding: 1px 6px;
+  flex-shrink: 0;
+  color: #fff;
+}
+
+/* Esgotados */
+.esgotadosSection {
+  margin-top: 10px;
+  border-top: 1px dashed var(--gray-200);
+  padding-top: 8px;
+}
+
+.esgotadosLabel {
+  font-size: 10px;
+  color: var(--gray-400);
+  font-weight: 800;
+  letter-spacing: 0.8px;
+  margin-bottom: 5px;
+  padding-left: 3px;
+  text-transform: uppercase;
+}
+
+.esgotadoItem {
+  padding: 5px 9px;
+  margin: 2px 0;
+  border-radius: var(--radius-sm);
+  background: var(--gray-50);
+  border: 1px solid #f0f0f0;
+  font-size: 11.5px;
+  color: #c4c4c4;
+  user-select: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: line-through;
+}
+
+.esgotadoBadge {
+  background: var(--gray-200);
+  color: var(--gray-400);
+  font-size: 9.5px;
+  font-weight: 800;
+  border-radius: 20px;
+  padding: 1px 6px;
+}
